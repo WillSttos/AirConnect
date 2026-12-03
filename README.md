@@ -12,7 +12,7 @@ O AirConnect recebe o espelhamento AirPlay do iPhone e mostra a imagem dentro da
 
 ![Tela principal do AirConnect](screenshot-dark.png)
 
-*Captura real da interface em espera, sem simular uma transmissão do iPhone.*
+*Captura enviada pelo usuário, com espelhamento do iPhone ativo.*
 
 | Recurso | Como funciona |
 | --- | --- |
