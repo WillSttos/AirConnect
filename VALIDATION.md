@@ -1,9 +1,9 @@
-# Validação da versão 0.5
+# Validação — AirConnect 0.5.1
 
-- Build WPF x64 concluído.
-- Instalador online: 4.395.571 bytes.
-- Instalação real baixando os arquivos da Microsoft e GitHub: código 0.
-- Configurações preservadas (comparação SHA-256).
-- .NETCore e WindowsDesktop 10.0.15 presentes na pasta privada do app.
-- Interface e configurações abertas; capturas reais incluídas.
-- Não foi realizado novo teste físico com iPhone nesta versão.
+- Interface WPF e instalador Inno Setup compilados com sucesso.
+- Bonjour x64 obtido diretamente do servidor da Apple; SHA-256 conferido e assinatura digital Apple válida.
+- O instalador verifica serviço Bonjour e dnssd.dll x64 antes de baixar a dependência.
+- Download ou hash inválido, cancelamento de elevação, falha MSI e reinicialização necessária possuem tratamento em PT-BR/EN.
+- Este PC já possui Bonjour. A instalação em um Windows sem Bonjour e a interação com UAC ainda precisam de teste em uma máquina limpa.
+- Não foi realizado novo teste físico de AirPlay com iPhone nesta correção. O receptor nativo permanece o mesmo da versão anterior.
+- Atualização local concluída com código de saída 0; executável instalado informa versão 0.5.1.0. Bonjour existente preservado, sem reinicialização solicitada.

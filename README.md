@@ -4,7 +4,7 @@
 
 <p align="center"><strong>Espelhamento do iPhone no Windows, em uma interface feita para ser simples de usar.</strong><br>Windows x64 · Português (BR) / English · Temas claro e escuro</p>
 
-<p align="center"><a href="https://github.com/WillSttos/AirConnect/releases/tag/v0.5.0"><strong>↓ Baixar AirConnect para Windows</strong></a> · <a href="#como-conectar">Como conectar</a> · <a href="https://github.com/WillSttos/AirConnect/issues">Relatar um problema</a></p>
+<p align="center"><a href="https://github.com/WillSttos/AirConnect/releases/tag/v0.5.1"><img src="download.svg" alt="Baixar AirConnect para Windows x64" width="320"></a> · <a href="#como-conectar">Como conectar</a> · <a href="https://github.com/WillSttos/AirConnect/issues">Relatar um problema</a></p>
 
 ## Sua tela, em um só lugar
 
@@ -26,10 +26,11 @@ O AirConnect recebe o espelhamento AirPlay do iPhone e mostra a imagem dentro da
 
 ## Instalação leve, componentes sob demanda
 
-Baixe **AirConnect-Setup-0.5.0-x64.exe** na página da versão. O instalador tem aproximadamente **4,4 MB**; os componentes maiores são baixados durante a instalação.
+Baixe **AirConnect-Setup-0.5.1-x64.exe** na página da versão. O instalador tem aproximadamente **4,4 MB**; os componentes maiores são baixados durante a instalação.
 
 - .NET 10: servidores oficiais da Microsoft.
-- Receptor AirConnect e fontes nativos: arquivos desta versão no GitHub.
+- Receptor AirConnect e fontes nativos: arquivos versionados do projeto no GitHub.
+- Bonjour: baixado diretamente da Apple e instalado automaticamente, somente se necessário.
 - Downloads conferidos com SHA-256 antes da instalação.
 - Instalação na conta do usuário, com atalho no menu Iniciar.
 
@@ -40,7 +41,7 @@ O download total é maior que o instalador (aproximadamente 153 MB de componente
 - Windows 10 1809 ou posterior / Windows 11, **x64**.
 - iPhone e computador na mesma rede local.
 - Internet durante a instalação.
-- **Bonjour da Apple já instalado** para descoberta na rede. O Bonjour não é redistribuído pelo AirConnect. Consulte o [suporte da Apple](https://support.apple.com/).
+- Permissão de administrador somente se for necessário instalar o Bonjour. O instalador baixa o pacote oficial da Apple, verifica o SHA-256 e solicita autorização ao Windows. Não é necessário baixar o Bonjour manualmente.
 
 ## Como conectar
 
@@ -63,7 +64,7 @@ Esta versão está marcada como **pré-lançamento**. A instalação online e a 
 
 ## Código-fonte e compilação
 
-O pacote **AirConnect-v0.5.0-source.zip**, na versão publicada, contém a interface WPF, recursos, fontes, script de compilação e instalador. O arquivo **UxPlay-AirConnect-v04-source.tar.gz** contém o código nativo modificado correspondente ao receptor distribuído.
+O pacote **AirConnect-v0.5.1-source.zip**, na versão publicada, contém a interface WPF, recursos, fontes, script de compilação e instalador. O arquivo **UxPlay-AirConnect-v04-source.tar.gz** contém o código nativo modificado correspondente ao receptor distribuído.
 
 Para compilar a interface e o instalador, extraia o pacote, instale o **.NET SDK 10 x64** e o **Inno Setup 7**, depois execute no PowerShell:
 
@@ -84,4 +85,4 @@ Código do projeto distribuído sob [GPL-3.0](LICENSE); componentes de terceiros
 
 ---
 
-**English:** AirConnect is a Windows x64 AirPlay receiver with an integrated mirroring view, light/dark themes, and Brazilian Portuguese / English UI. Download the online installer from [Releases](https://github.com/WillSttos/AirConnect/releases/tag/v0.5.0). Internet is required for setup; Apple Bonjour must already be installed. Start mirroring in the app, then select AirConnect in iPhone Control Center → Screen Mirroring. Both devices must be on the same local network.
+**English:** AirConnect is a Windows x64 AirPlay receiver with an integrated mirroring view, light/dark themes, and Brazilian Portuguese / English UI. Download the online installer from [Releases](https://github.com/WillSttos/AirConnect/releases/tag/v0.5.1). Internet is required for setup; Apple Bonjour is downloaded from Apple and installed automatically if missing; Windows will request administrator permission. Start mirroring in the app, then select AirConnect in iPhone Control Center → Screen Mirroring. Both devices must be on the same local network.
