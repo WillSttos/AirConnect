@@ -4,7 +4,7 @@
 
 <p align="center"><strong>Espelhamento do iPhone no Windows, em uma interface feita para ser simples de usar.</strong><br>Windows x64 · Português (BR) / English · Temas claro e escuro</p>
 
-<p align="center"><a href="https://github.com/WillSttos/AirConnect/releases/tag/v0.5.1"><img src="download.svg" alt="Baixar AirConnect para Windows x64" width="320"></a> · <a href="#como-conectar">Como conectar</a> · <a href="https://github.com/WillSttos/AirConnect/issues">Relatar um problema</a></p>
+<p align="center"><a href="https://github.com/WillSttos/AirConnect/releases/download/v0.5.1/AirConnect-Setup-0.5.1-x64.exe"><img src="download.svg" alt="Baixar AirConnect para Windows x64" width="320"></a> · <a href="#como-conectar">Como conectar</a> · <a href="https://github.com/WillSttos/AirConnect/issues">Relatar um problema</a></p>
 
 ## Sua tela, em um só lugar
 
